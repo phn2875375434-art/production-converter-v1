@@ -1,0 +1,9 @@
+/.venv/
+/runtime/
+__pycache__/
+*.py[cod]
+*.xlsx
+*.xls
+*.xlsm
+*.zip
+!/assets/*.xlsx
